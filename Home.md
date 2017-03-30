@@ -1,1 +1,5 @@
-Welcome to the Xamarin.Auth wiki!
+# Xamarin.Auth wiki
+
+Getting Started: ./GettingStarted.md
+
+Details: ./Details.md
