@@ -21,7 +21,7 @@ public class SecureStorageAccountStore
         var accounts = await FindAccountsForServiceAsync(serviceId);
 
         // Remove existing account with Id if exists
-        accounts.RemoveAny(a => a.Username == account.Username);
+        accounts.RemoveAll(a => a.Username == account.Username);
 
         // Add account we are saving
         accounts.Add(account);
