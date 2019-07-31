@@ -1,7 +1,7 @@
 # Xamarin.Auth wiki
 
-[Getting Started](./GettingStarted.md) 
+[Getting Started](./GettingStarted) 
 
-[Details](./Details.md)
+[Details](./Details)
 
-[AccountStore to Xamarin.Essentials SecureStorage Migration Guide](./Migrating-from-AccountStore-to-Xamarin.Essentials-SecureStorage.md)
+[AccountStore to Xamarin.Essentials SecureStorage Migration Guide](./Migrating-from-AccountStore-to-Xamarin.Essentials-SecureStorage)
