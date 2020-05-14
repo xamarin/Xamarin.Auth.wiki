@@ -49,12 +49,12 @@ public class SecureStorageAccountStore
 
     public static async Task MigrateAllAccountsAsync(string serviceId, IEnumerable<Account> accountStoreAccounts)
     {
-        var wasMigrated = await SecureStorage.GetAsync("XamarinAuthAccountStoreMigrated");
+        var wasMigrated = await SecureStorage.GetAsync("$XamarinAuthAccountStoreMigrated{serviceId}");
 
         if (wasMigrated == "1")
             return;
 
-        await SecureStorage.SetAsync("XamarinAuthAccountStoreMigrated", "1");
+        await SecureStorage.SetAsync($"XamarinAuthAccountStoreMigrated{serviceId}", "1");
 
         // Just in case, look at existing 'new' accounts
         var accounts = await FindAccountsForServiceAsync(serviceId);
