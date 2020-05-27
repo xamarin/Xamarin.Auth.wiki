@@ -49,7 +49,7 @@ public class SecureStorageAccountStore
 
     public static async Task MigrateAllAccountsAsync(string serviceId, IEnumerable<Account> accountStoreAccounts)
     {
-        var wasMigrated = await SecureStorage.GetAsync("$XamarinAuthAccountStoreMigrated{serviceId}");
+        var wasMigrated = await SecureStorage.GetAsync($"XamarinAuthAccountStoreMigrated{serviceId}");
 
         if (wasMigrated == "1")
             return;
